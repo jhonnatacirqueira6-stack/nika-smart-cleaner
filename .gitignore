@@ -1,0 +1,7 @@
+*.zip
+gradle-8.0/
+.gradle/
+build/
+app/build/
+.idea/
+*.iml

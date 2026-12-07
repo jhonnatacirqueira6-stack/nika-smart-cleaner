@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#1F1F1F</color>
+    <color name="primaryDarkColor">#0D0D0D</color>
+    <color name="accentColor">#D4AF37</color>
+
+    <color name="background_light">#FAFAFA</color>
+    <color name="surface_card">#FFFFFF</color>
+
+    <color name="text_primary">#1F1F1F</color>
+    <color name="text_secondary">#757575</color>
+    <color name="border_soft">#E0E0E0</color>
+
+    <color name="status_normal">#27AE60</color>
+    <color name="status_warning">#E5A93C</color>
+    <color name="status_critical">#C0392B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

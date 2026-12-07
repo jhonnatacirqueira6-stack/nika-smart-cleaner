@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Nika Smart Cleaner</string>
+    <string name="title_memory">Otimização de Memória RAM</string>
+    <string name="title_cleaner">Limpeza de Arquivos Temporários</string>
+    <string name="title_overlay">Vela Flutuante Inteligente</string>
+    <string name="btn_optimize">Otimizar Memória</string>
+    <string name="btn_clean">Limpar Caches Seguros</string>
+    <string name="btn_overlay_toggle">Ativar Vela Flutuante</string>
+    <string name="status_normal">Estado: Normal</string>
+    <string name="status_warning">Estado: Atenção</string>
+    <string name="status_critical">Estado: Crítico</string>
+    <string name="desc_disclaimer">O Android gerencia os processos automaticamente. O aplicativo realiza limpezas seguras e protege seus dados pessoais.</string>
+</resources>
